@@ -1,0 +1,5 @@
+10 REM THIS IS ONLY A TEST
+20 Print "Hi... We ARE watching you";
+30 PRINT "..."
+31 PRINT "JUST KIDDING"
+40 END
